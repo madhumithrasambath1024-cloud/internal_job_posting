@@ -22,7 +22,7 @@ const ApplicationStatus = () => {
           </tr>
         </tbody>
       </table>
-    </div>
+    </div> 
   );
 };
 
