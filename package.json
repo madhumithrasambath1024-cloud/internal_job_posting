@@ -1,0 +1,23 @@
+{
+  "name": "mithra",
+  "version": "1.0.0",
+  "description": "https://sonar.server.examly.io/dashboard?id=iamneo-production-4_56198efc-1b0c-41fc-932f-45389e7a1039-d838124d-8fd7-4dab-b2c1-944440646d89&amp;codeScope=overall",
+  "homepage": "https://github.com/iamneo-production-4/56198efc-1b0c-41fc-932f-45389e7a1039-d838124d-8fd7-4dab-b2c1-944440646d89#readme",
+  "bugs": {
+    "url": "https://github.com/iamneo-production-4/56198efc-1b0c-41fc-932f-45389e7a1039-d838124d-8fd7-4dab-b2c1-944440646d89/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamneo-production-4/56198efc-1b0c-41fc-932f-45389e7a1039-d838124d-8fd7-4dab-b2c1-944440646d89.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.11.0"
+  }
+}
